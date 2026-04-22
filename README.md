@@ -10,7 +10,7 @@ Parse a Microsoft `.docx` file and produce an XML document listing every paragra
 ## CLI
 
 ```sh
-python docx_to_xml.py input.docx output.xml
+python3 docx_to_xml.py input.docx output.xml
 ```
 
 Writes a file of the form:
@@ -52,7 +52,7 @@ testable and extendable:
 ## Tests
 
 ```sh
-python -m unittest
+python3 -m unittest
 ```
 
 ### Coverage
@@ -61,9 +61,9 @@ The project is held to **100 % line + branch coverage** on `docx_to_xml.py`.
 `.coveragerc` enforces this via `fail_under = 100`.
 
 ```sh
-python -m pip install coverage           # one-time, e.g. inside a venv
-python -m coverage run -m unittest
-python -m coverage report
+python3 -m pip install coverage           # one-time, e.g. inside a venv
+python3 -m coverage run -m unittest
+python3 -m coverage report
 ```
 
 ## Roadmap
